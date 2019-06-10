@@ -16,5 +16,5 @@ db.createCollection(name, options);
 ### How can you see the connection used by Mongos?
 
 ```
-db_adminCommand (“connPoolStats”);
+db.runCommand( { "connPoolStats" : 1 } )
 ```
