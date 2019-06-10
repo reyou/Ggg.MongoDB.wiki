@@ -1,6 +1,6 @@
 ### Inserting a document
 ```
-database.collection.insert (document)
+db.collection.insert (document)
 ```
 
 ### Drop collection
