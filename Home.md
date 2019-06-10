@@ -1,3 +1,8 @@
+### Inserting a document
+```
+database.collection.insert (document)
+```
+
 ### Drop collection
 ```
 db.collection.drop();
